@@ -1,0 +1,28 @@
+{
+    "name": "chrome-extension-test",
+    "description": "Base Level Extension",
+    "version": "0.1",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "hello.html",
+        "default_icon": "icon128.png"
+    },
+    "icons": {
+        "16": "images/icon16.png",
+        "32": "images/icon32.png",
+        "48": "images/icon48.png",
+        "128": "images/icon128.png"
+    },
+    "content_scripts": [
+        {
+            "js": [
+                "scripts/content.js"
+            ],
+            "matches": [
+                "https://developer.chrome.com/docs/extensions/*",
+                "https://developer.chrome.com/docs/webstore/*",
+                "https://developer.chrome.com/docs/devtools/*"
+            ]
+        }
+    ]
+}
